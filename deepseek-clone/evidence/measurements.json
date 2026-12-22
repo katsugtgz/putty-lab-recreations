@@ -1,0 +1,28 @@
+{
+  "capturedAt": "2026-12-22",
+  "target": "https://labs.google/playwithputty",
+  "selector": "main section:first-of-type",
+  "viewports": ["1440x900", "390x844"],
+  "level": "exact",
+  "replica": {
+    "load": { "round": 1, "pass": true, "overall": 99.7, "layout": 99.3, "style": 100, "pixels": 99.7, "motion": 100 },
+    "hover": { "round": 2, "pass": true, "overall": 99.2, "layout": 99.5, "style": 100, "pixels": 100, "motion": 97.3 }
+  },
+  "heroBoxes1440": {
+    "root": [0, 0, 1440, 979],
+    "h1": [256, 176, 928, 306],
+    "subtitle": [439, 530, 563, 37],
+    "cta": [613, 591, 213, 68],
+    "chevron": [704, 683, 32, 32]
+  },
+  "pairedReplay": {
+    "pointerFrames": 14,
+    "scrollFrames": 8,
+    "hoverFrames": 5,
+    "cursorDeltaPx": { "meanMax": 233.8, "worst": 441.1, "lateFrameMin": 1.4 }
+  },
+  "checks": {
+    "nodeCheck": "PASS",
+    "pageErrors": 0
+  }
+}
