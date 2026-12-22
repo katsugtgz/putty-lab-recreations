@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f7">
+    <meta name="description" content="Two interactive Play with Putty frontend recreations with pointer-following motion, feature demos, and measured design notes.">
+    <title>Play with Putty · Clone Studies</title>
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#top">Putty studies</a>
+      <a class="source-link" href="https://labs.google/playwithputty">Original experiment</a>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="kicker">Two builds · one reference</p>
+          <h1 id="title">Play with<br>Putty studies</h1>
+          <p class="lede">Independent interactive recreations exploring the movement, typography, and playful collaboration cues of Google Labs’ experiment.</p>
+          <a class="primary-link" href="first-clone/">Explore first recreation <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="showcase">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="showcase-poster.png">
+            <img src="showcase.gif" width="960" height="600" alt="Three colorful collaborator cursors trail across the Play with Putty headline in the independent recreation" fetchpriority="high">
+          </picture>
+          <figcaption>Cursor trails and responsive lettering · independent recreation</figcaption>
+        </figure>
+      </section>
+      <section class="builds" aria-labelledby="build-title">
+        <div class="section-heading">
+          <h2 id="build-title">Choose a build</h2>
+          <p>Both are real HTML, CSS, and JavaScript. Neither is connected to a collaboration service.</p>
+        </div>
+        <div class="build-grid">
+          <article class="build">
+            <p class="build-label">Build 01</p>
+            <h3>First recreation</h3>
+            <p>Measured layout and motion with documented interaction states and visual comparisons.</p>
+            <div class="build-links"><a href="first-clone/">Open recreation <span aria-hidden="true">↗</span></a><a href="first-clone/DESIGN.md">Design notes</a></div>
+          </article>
+          <article class="build">
+            <p class="build-label">Build 02</p>
+            <h3>Independent recreation</h3>
+            <p>A separate implementation with its own motion tuning, cursor layering, and browser checks.</p>
+            <div class="build-links"><a href="deepseek-clone/">Open recreation <span aria-hidden="true">↗</span></a><a href="deepseek-clone/DESIGN.md">Design notes</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Unofficial frontend studies. Google branding, copy, and referenced media remain their owners’ materials.</p>
+      <a href="https://github.com/katsugtgz/putty-lab-recreations">Source on GitHub</a>
+    </footer>
+  </body>
+</html>

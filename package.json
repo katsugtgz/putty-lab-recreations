@@ -4,8 +4,8 @@
   "type": "module",
   "scripts": {
     "setup": "npm install",
-    "check:first": "node first-clone/check.mjs http://127.0.0.1:4191/first-clone/",
-    "check:independent": "node deepseek-clone/check.mjs http://127.0.0.1:4191/deepseek-clone/"
+    "check:first": "node first-clone/check.mjs http://127.0.0.1:4173/first-clone/",
+    "check:independent": "node deepseek-clone/check.mjs http://127.0.0.1:4173/deepseek-clone/"
   },
   "devDependencies": {
     "playwright": "^1.56.1"
